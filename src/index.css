@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #04070d;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom telemetry scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070c16;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2f4d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00f2fe;
+}
+
+/* Subtle orbital grid background */
+.space-grid {
+  background-image: 
+    linear-gradient(to right, rgba(30, 47, 77, 0.15) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 47, 77, 0.15) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.space-dots {
+  background-image: radial-gradient(rgba(56, 189, 248, 0.15) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Glassmorphism panel styling */
+.glass-panel {
+  background: rgba(11, 17, 32, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(30, 47, 77, 0.6);
+}
+
+.glass-panel-glow {
+  background: rgba(11, 17, 32, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(0, 242, 254, 0.25);
+  box-shadow: 0 0 25px -5px rgba(0, 242, 254, 0.12);
+}
+
+/* Scanline effect */
+.scanline-overlay {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 242, 254, 0.04) 50%
+  );
+  background-size: 100% 4px;
+  pointer-events: none;
+}
